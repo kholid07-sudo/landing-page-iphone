@@ -106,6 +106,7 @@ a.btn-nav:hover{
 .btn-secondary{
     background-color: #ddd;
     color: #1d1d1f;
+    transition: all 0.3s
 }
 
 .btn-secondary:hover{
@@ -158,10 +159,61 @@ a.btn-nav:hover{
     height: auto;
 }
 
+/* style features seaction */
 
+.features-section{
+    background-color: white;
+    padding: 80px 0;
+    text-align: center;
+}
 
+.section-title{
+    font-size: 48px;
+    font-weight: 600;
+    margin-bottom: 60px;
+}
 
+.features-grid{
+    display: flex;
+    gap: 30px;
+}
 
+.feature-card{
+    background-color: #f5f5f7;
+    padding: 40px;
+    border-radius: 20px;
+    flex: 1;  /* fungsinya agar setiap(3) icon/kartu memiliki lebar yang sama*/
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /*agar animasi yang kita buat itu mulus*/
+}
 
+.feature-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 20px 30px rgb(0,0,0,0.1);
+}
+
+.feature-card h3{
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.feature-icon{
+    height: 60px;
+    margin-bottom: 20px;
+}
+
+.feature-card p{
+    font-size: 16px;
+    color: #6e6e73;
+}
+
+/* style footer */
+
+.main-footer{
+    padding: 40px 0;
+    text-align: center;
+    font-size: 14px;
+    color:#6e6e73;
+}
 
 
